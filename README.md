@@ -1,42 +1,151 @@
 # SpendWise AI
 
-A personal expense tracker in Indian rupees with machine learning, forecasting,
-plain-language insights and an optional AI assistant. Built for **one person on
-their own computer**.
+![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+![Flask 3.1](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)
+![scikit-learn 1.9](https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-database-003B57?logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/tested%20with-pytest-0A9EDC?logo=pytest&logoColor=white)
+
+SpendWise AI is a personal expense tracking application built with Python and
+Flask, working in Indian rupees (INR). It combines expense analytics, machine
+learning categorisation, anomaly detection, forecasting, rule-based insights and
+an optional AI assistant.
+
+It is designed for **one person's private use**. A separate **read-only public
+demo** runs on invented financial data.
+
+## Project links
+
+| Link | Address |
+| --- | --- |
+| GitHub repository | <https://github.com/riya9900/SpendWise-AI-Personal-Expense-Tracker> |
+| Live demo | _Placeholder: not deployed yet. The Render URL will be added here._ |
+
+**Contents:** [Screenshots](#screenshots) · [Features](#features) ·
+[Technology](#technology-stack) · [Architecture](#architecture) ·
+[Installation and usage](#installation-and-usage) ·
+[Machine learning](#category-suggestions-machine-learning) ·
+[AI assistant](#ai-assistant) · [Security](#security-and-privacy) ·
+[Limitations](#known-limitations) · [Documentation](#documentation)
+
+## Screenshots
+
+All screenshots display **invented practice data**, not real financial records.
+
+### Dashboard
 
 ![Dashboard with invented practice data](docs/screenshots/dashboard.png)
 
-*All screenshots show invented practice data.*
+*Totals, comparisons and charts for the selected period.*
 
-## Features
+### Forecast
 
-| Area | What you get |
-| --- | --- |
-| Transactions | Add, edit, delete, search, filter, CSV export |
-| Dashboard | Totals, savings rate, comparisons and charts |
-| Category suggestions | TF-IDF + Logistic Regression |
-| Unusual spending | Isolation Forest, with a stated reason |
-| Forecast | Next month's expenses, tested in time order |
-| Insights | Rule-based observations with their periods |
-| Assistant | Questions answered through read-only tools (optional) |
-| Security | This-computer-only by default, login, backups |
-| Online use | Production server and a read-only public demo |
+![Forecast section with invented practice data](docs/screenshots/forecast.png)
+
+*Next month's estimate, how it was tested, and category forecasts.*
+
+### Transactions and phone layout
 
 | Transactions | Phone |
 | --- | --- |
-| ![Transactions page](docs/screenshots/transactions.png) | ![Phone layout](docs/screenshots/mobile.png) |
+| <img src="docs/screenshots/transactions.png" alt="Transactions page with invented practice data" width="620"> | <img src="docs/screenshots/mobile.png" alt="Phone layout with invented practice data" width="220"> |
+| *Search, filter, edit and export records.* | *The same app on a narrow screen.* |
 
-![Forecast section](docs/screenshots/forecast.png)
+## Features
 
-## Technology
+**Expense and transaction management**
+- Add, edit and delete income and expenses.
+- Search and filter by type, category and date range.
+- Export the filtered records as CSV.
 
-Python, Flask, SQLite, Pandas, NumPy, scikit-learn, HTML, CSS, JavaScript and
-Chart.js. No front-end build step. Tests use pytest and Playwright.
-How the parts fit: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+**Dashboard and analytics**
+- Money in, money out, net balance and savings rate for this month, the previous
+  month or a custom range, compared with the period before.
+- Charts for income and expenses, spending by category and the expense trend.
 
-## Install on Windows (PowerShell)
+**Machine learning categorization**
+- Suggests an expense category from the description (TF-IDF + Logistic Regression).
+- Makes no suggestion when confidence is low, and never overrides your choice.
 
-You need Python 3.12 or newer (tested with 3.14) from <https://www.python.org>. Open the project folder, then:
+**Anomaly detection**
+- Flags unusual expenses with an Isolation Forest, and states a reason.
+
+**Expense forecasting**
+- Estimates next month's expenses, with methods tested in time order.
+
+**Smart financial insights**
+- Rule-based observations, each with the period it covers.
+
+**Optional AI assistant**
+- Answers questions about your records through read-only tools.
+
+**Security and privacy**
+- Answers only your own computer by default, with an optional login.
+- Compulsory login and HTTPS in production, login limits and backups.
+- Read-only public demo, separate from your records.
+
+## Technology stack
+
+| Layer | Technologies |
+| --- | --- |
+| Backend | Python, Flask |
+| Database | SQLite |
+| Data and machine learning | Pandas, NumPy, scikit-learn |
+| Frontend | HTML, CSS, JavaScript, Chart.js (no build step) |
+| Production server | Waitress |
+| Testing | pytest, Playwright (browser tests) |
+| AI assistant (optional) | An LLM API with tool calling: Groq, Gemini, OpenAI or a custom provider |
+
+## Architecture
+
+```mermaid
+flowchart TD
+    browser["Browser: HTML, CSS, JavaScript, Chart.js"]
+    security["app/security.py: access control and headers"]
+    routes["app/routes: check requests and reply"]
+    services["app/services: queries, totals, insights, assistant tools"]
+    ml["ml: categorisation, anomalies, forecasting"]
+    database[("SQLite: financial records")]
+    auth[("auth.db: login attempts and sessions")]
+    llm["app/services/llm.py"]
+    provider["External AI provider (optional)"]
+    dataset["ml/data: expense descriptions CSV"]
+    train["ml/train.py"]
+    model["ml/models: trained category model"]
+
+    browser -->|HTTP and JSON| security
+    security --> routes
+    security -->|when login is on| auth
+    routes --> services
+    routes -->|health checks| database
+    routes -->|passes records or text| ml
+    services --> database
+    services -->|passes records| ml
+    services -->|assistant only| llm
+    llm --> provider
+    dataset --> train
+    train --> model
+    ml -->|loads| model
+```
+
+The same Flask application runs locally with `run.py` and in production with
+`serve.py` (Waitress). The public demo is that application with a temporary,
+read-only database of invented records and the assistant switched off. More
+detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Installation and usage
+
+The commands are for Windows PowerShell.
+
+### Initial installation
+
+You need Python 3.12 or newer (tested with 3.14) from <https://www.python.org>. Get the code, then run the
+rest from the project folder:
+
+```powershell
+git clone https://github.com/riya9900/SpendWise-AI-Personal-Expense-Tracker.git
+Set-Location SpendWise-AI-Personal-Expense-Tracker
+```
 
 ```powershell
 py -m venv "$env:USERPROFILE\.venvs\spendwise"
@@ -50,7 +159,7 @@ python run.py
 
 Open <http://127.0.0.1:5000>. Press Ctrl+C to stop.
 
-### Every time after that
+### Normal startup
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
@@ -58,10 +167,41 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 python run.py
 ```
 
-### Try it with invented data
+### Invented practice data
 
 `python run_practice.py` (unusual spending), or add `forecast`, `insights` or
 `assistant`, then open <http://127.0.0.1:5001>. Your real database is not opened.
+
+### Public demo mode
+
+```powershell
+python serve.py --demo
+```
+
+Open <http://127.0.0.1:8000>. The data is invented and rebuilt at each start, and
+nothing can be changed. The demo has no user accounts and keeps no personal records.
+
+### Train the category model
+
+```powershell
+python -m ml.train
+```
+
+Run it once before using suggestions, after changing the CSV, and after updating
+the libraries. A running app picks up the new model. Without a model, everything
+else works as before.
+
+### Running tests
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python -m playwright install chromium
+python -m pytest
+```
+
+The first line installs pytest and Playwright; the second downloads the browser
+used by `tests/test_browser.py`. No test calls a real AI service or reads your
+real database or settings.
 
 ## Settings and secrets
 
@@ -74,13 +214,16 @@ GitHub or OneDrive:
 
 [.env.example](.env.example) lists them with placeholders.
 
-## Back up your data
+## Backup and restore
 
 ```powershell
 python -m flask --app app backup-db
+python -m flask --app app restore-db instance\backups\FILE.db
 ```
 
-The copy goes to `instance\backups\`. How to restore it:
+A backup is saved in `instance\backups\` and checked after it is written. Replace
+`FILE.db` with the backup's name. Restore asks first and saves your current
+records before replacing them. More:
 [docs/SECURITY.md](docs/SECURITY.md#back-up-and-restore).
 
 ## How the figures work
@@ -97,7 +240,7 @@ The copy goes to `instance\backups\`. How to restore it:
 
 Beginner explanation: [docs/ML_LEARNING_GUIDE.md](docs/ML_LEARNING_GUIDE.md).
 
-### Architecture
+### Training pipeline
 
 ```
 ml/data/expense_descriptions.csv
@@ -108,14 +251,7 @@ ml/data/expense_descriptions.csv
   -> app/routes/suggestions.py -> app/static/js/suggest.js
 ```
 
-### Train
-
-```powershell
-python -m ml.train
-```
-
-Run it once before using suggestions, and again after changing the CSV. A running
-app picks up the new model. Without a model, everything else works as before.
+To run it, see [Train the category model](#train-the-category-model).
 
 ### Dataset
 
@@ -221,17 +357,33 @@ up, and it can only read.
 
 Limits: 500 characters per question, 8 questions a minute and 100 a day.
 
-## Testing
+## Security and privacy
 
-```powershell
-python -m pip install -r requirements-dev.txt
-python -m playwright install chromium
-python -m pytest
-```
+By default only this computer can use the app, and there is no password. The
+database is not encrypted by the app and, inside OneDrive, is synced. To put it
+online, follow [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): login and HTTPS are then
+compulsory. To show it to other people, use the demo, never your own records:
+`python serve.py --demo`, then open <http://127.0.0.1:8000>.
 
-The first two lines are only for the browser tests; without them
-`tests/test_browser.py` is skipped. No test calls a real AI service or reads your
-real database or settings.
+- Your records stay in SQLite on your computer or your own server; the optional AI
+  assistant is the exception and is described [above](#ai-assistant).
+- Production requires a password, a secret key, listed host names, HTTPS and a
+  data folder outside the project.
+- Wrong passwords are limited, and logging out ends every session.
+- Settings files, databases, backups, exports and logs are excluded by `.gitignore`.
+
+Details: [docs/SECURITY.md](docs/SECURITY.md).
+
+## Known limitations
+
+- One user; no separate accounts, recurring entries, budgets or bank import.
+- Rupees only. Category suggestions understand English letters only.
+- The category model learned from a small hand-written dataset; its accuracy on
+  your own spending has not been measured.
+- Forecasts and unusual-spending flags are estimates that need enough history.
+- The AI assistant can be wrong; check important figures on the Dashboard.
+- Charts show ₹0 for months with no records.
+- Not tested with screen readers, Firefox, Safari or a physical phone.
 
 ## Documentation
 
@@ -244,22 +396,3 @@ real database or settings.
   [forecasting](docs/FORECASTING_LEARNING_GUIDE.md),
   [insights](docs/SMART_INSIGHTS_LEARNING_GUIDE.md),
   [AI assistant](docs/AI_ASSISTANT_LEARNING_GUIDE.md)
-
-## Security and privacy
-
-By default only this computer can use the app, and there is no password. The
-database is not encrypted by the app and, inside OneDrive, is synced. To put it
-online, follow [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): login and HTTPS are then
-compulsory. To show it to other people, use the demo, never your own records:
-`python serve.py --demo`, then open <http://127.0.0.1:8000>.
-
-## Known limitations
-
-- One user; no separate accounts, recurring entries, budgets or bank import.
-- Rupees only. Category suggestions understand English letters only.
-- The category model learned from a small hand-written dataset; its accuracy on
-  your own spending has not been measured.
-- Forecasts and unusual-spending flags are estimates that need enough history.
-- The AI assistant can be wrong; check important figures on the Dashboard.
-- Charts show ₹0 for months with no records.
-- Not tested with screen readers, Firefox, Safari or a physical phone.
