@@ -1,0 +1,26 @@
+# Files Git should not save
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Your private database
+instance/
+
+# Secrets (.env.example has placeholders only and stays in Git)
+.env
+*.env
+.env.*
+!.env.example
+
+# Databases, backups, exports and logs can all hold your finances
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+spendwise-transactions*.csv
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ml/models/

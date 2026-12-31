@@ -1,0 +1,56 @@
+<!-- The add/edit form and the delete confirmation, used by every page. -->
+<dialog id="editor" aria-labelledby="editor-title">
+    <form id="editor-form" novalidate>
+        <h2 id="editor-title">Add transaction</h2>
+        <p class="notice error" id="form-error" role="alert" hidden></p>
+
+        <fieldset class="segmented">
+            <legend>Type</legend>
+            <label><input type="radio" name="type" value="expense" checked><span>Expense</span></label>
+            <label><input type="radio" name="type" value="income"><span>Income</span></label>
+        </fieldset>
+        <p class="field-error" data-error="type"></p>
+
+        <label for="f-amount">Amount (₹)</label>
+        <input id="f-amount" name="amount" inputmode="decimal" autocomplete="off" required aria-describedby="e-amount">
+        <p class="field-error" data-error="amount" id="e-amount"></p>
+
+        <label for="f-description">Description (optional)</label>
+        <input id="f-description" name="description" maxlength="200" autocomplete="off" aria-describedby="e-description">
+        <p class="field-error" data-error="description" id="e-description"></p>
+
+        <label for="f-category">Category</label>
+        <select id="f-category" name="category_id" required aria-describedby="e-category"></select>
+        <p class="field-error" data-error="category_id" id="e-category"></p>
+        <div id="suggestion" class="suggestion" role="status" hidden>
+            <p id="suggestion-text"></p>
+            <meter id="suggestion-meter" min="0" max="1" aria-label="Confidence" hidden></meter>
+            <button type="button" class="button" id="suggestion-use" hidden></button>
+        </div>
+
+        <label for="f-date">Date</label>
+        <input id="f-date" name="date" type="date" required aria-describedby="e-date">
+        <p class="field-error" data-error="date" id="e-date"></p>
+
+        <label for="f-method">Payment method (optional)</label>
+        <input id="f-method" name="payment_method" maxlength="30" list="methods" autocomplete="off" aria-describedby="e-method">
+        <datalist id="methods"><option value="UPI"><option value="Cash"><option value="Card"><option value="Bank transfer"></datalist>
+        <p class="field-error" data-error="payment_method" id="e-method"></p>
+
+        <div class="dialog-actions">
+            <button type="button" class="button" data-close>Cancel</button>
+            <button type="submit" class="button primary" id="save-button">Save transaction</button>
+        </div>
+    </form>
+</dialog>
+
+<dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Delete this transaction?</h2>
+    <p id="confirm-text"></p>
+    <p>This cannot be undone.</p>
+    <p class="notice error" id="confirm-error" role="alert" hidden></p>
+    <div class="dialog-actions">
+        <button type="button" class="button" data-close autofocus>Cancel</button>
+        <button type="button" class="button danger" id="delete-button">Delete</button>
+    </div>
+</dialog>

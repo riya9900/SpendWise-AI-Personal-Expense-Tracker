@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Transactions | SpendWise AI{% endblock %}
+{% block heading %}Transactions{% endblock %}
+
+{% block content %}
+<form id="filters" class="filters" role="search">
+    <label class="wide">Search description or category
+        <input type="search" name="q" maxlength="200">
+    </label>
+    <label>Type
+        <select name="type">
+            <option value="">All types</option>
+            <option value="expense">Expense</option>
+            <option value="income">Income</option>
+        </select>
+    </label>
+    <label>Category
+        <select name="category_id"><option value="">All categories</option></select>
+    </label>
+    <label>From date <input type="date" name="start_date"></label>
+    <label>To date <input type="date" name="end_date"></label>
+    <button type="reset" class="button">Clear filters</button>
+</form>
+
+<section class="summary" aria-label="Totals for the transactions shown">
+    <dl>
+        <div><dt>Money in</dt><dd id="sum-in">–</dd></div>
+        <div><dt>Money out</dt><dd id="sum-out">–</dd></div>
+        <div class="net"><dt>Net</dt><dd id="sum-net">–</dd></div>
+    </dl>
+</section>
+
+<section class="panel" aria-label="Transaction list">
+    <p id="result-count" class="muted" aria-live="polite"></p>
+    <div id="load-state" class="state" role="status">Loading...</div>
+    <div id="results"></div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/transactions.js') }}"></script>
+{% endblock %}

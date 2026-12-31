@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | SpendWise AI{% endblock %}
+{% block heading %}Dashboard{% endblock %}
+
+{% block content %}
+<form id="period" class="filters period" novalidate>
+    <label>Period
+        <select name="period">
+            <option value="current">This month</option>
+            <option value="previous">Previous month</option>
+            <option value="custom">Custom range</option>
+        </select>
+    </label>
+    <label class="custom" hidden>From date <input type="date" name="start_date"></label>
+    <label class="custom" hidden>To date <input type="date" name="end_date"></label>
+    <button type="submit" class="button custom" hidden>Show range</button>
+</form>
+<p id="period-error" class="notice error" role="alert" hidden></p>
+
+<div id="load-state" class="state" role="status">Loading...</div>
+
+<div id="overview" hidden>
+    <section class="summary" aria-labelledby="period-title">
+        <h2 id="period-title"></h2>
+        <dl>
+            <div><dt>Money in</dt><dd id="sum-in"></dd><dd class="change" id="change-income"></dd></div>
+            <div><dt>Money out</dt><dd id="sum-out"></dd><dd class="change" id="change-expense"></dd></div>
+            <div><dt>Savings rate</dt><dd id="savings-rate"></dd><dd class="change" id="savings-note"></dd></div>
+            <div class="net"><dt>Net balance</dt><dd id="sum-net"></dd><dd class="change" id="change-net"></dd></div>
+        </dl>
+    </section>
+
+    <section class="panel chart-panel" aria-labelledby="insight-title">
+        <h2 id="insight-title">Smart Financial Insights</h2>
+        <p class="muted">Covers the calendar month in which your chosen period ends.</p>
+        <div id="insights" aria-live="polite"></div>
+    </section>
+
+    <section class="panel chart-panel" aria-labelledby="anomaly-title">
+        <h2 id="anomaly-title">Unusual spending</h2>
+        <p class="muted">Expenses in this period that differ from your own history. Unusual does not mean wrong or fraudulent, and nothing is changed or blocked.</p>
+        <div id="anomalies" aria-live="polite"></div>
+    </section>
+
+    <section class="panel chart-panel" aria-labelledby="bar-title">
+        <h2 id="bar-title">Income and expenses by month</h2>
+        <p class="muted" id="bar-note"></p>
+        <p class="empty" id="bar-empty" hidden></p>
+        <div class="chart"><canvas id="bar-chart" role="img" aria-label="Bar chart of monthly income and expenses. The figures are in the table below."></canvas></div>
+    </section>
+
+    <div class="chart-grid">
+        <section class="panel chart-panel" aria-labelledby="category-title">
+            <h2 id="category-title">Expenses by category</h2>
+            <p class="muted">For the selected period</p>
+            <p class="empty" id="category-empty" hidden></p>
+            <div class="chart"><canvas id="category-chart" role="img" aria-label="Doughnut chart of expenses by category. The figures are listed below."></canvas></div>
+            <ul id="category-list" class="legend"></ul>
+        </section>
+
+        <section class="panel chart-panel" aria-labelledby="trend-title">
+            <h2 id="trend-title">Monthly expense trend</h2>
+            <p class="muted" id="trend-note"></p>
+            <p class="empty" id="trend-empty" hidden></p>
+            <div class="chart"><canvas id="trend-chart" role="img" aria-label="Line chart of monthly expenses. The figures are in the table below."></canvas></div>
+        </section>
+    </div>
+
+    <section class="panel chart-panel" aria-labelledby="forecast-title">
+        <h2 id="forecast-title">Next month's forecast</h2>
+        <p class="muted">An estimate from finished months, not guaranteed spending. It does not follow the period chosen above.</p>
+        <p class="empty" id="forecast-empty" hidden></p>
+        <div class="chart"><canvas id="forecast-chart" role="img" aria-label="Bar chart of actual monthly expenses and the forecast. The forecast figure is written below."></canvas></div>
+        <div id="forecast" aria-live="polite"></div>
+    </section>
+
+    <details class="panel figures">
+        <summary>Monthly figures as a table</summary>
+        <div id="monthly-table"></div>
+    </details>
+
+    <section class="panel" aria-labelledby="recent-title">
+        <div class="panel-head">
+            <h2 id="recent-title">Latest in this period</h2>
+            <a href="{{ url_for('pages.transactions_page') }}">View all transactions</a>
+        </div>
+        <div id="recent"></div>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script src="{{ url_for('static', filename='js/anomalies.js') }}"></script>
+<script src="{{ url_for('static', filename='js/forecast.js') }}"></script>
+<script src="{{ url_for('static', filename='js/insights.js') }}"></script>
+<script src="{{ url_for('static', filename='js/overview.js') }}"></script>
+{% endblock %}

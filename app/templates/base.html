@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}SpendWise AI{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body{% if config.DEMO %} class="demo"{% endif %}>
+    <svg xmlns="http://www.w3.org/2000/svg" hidden>
+        <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></symbol>
+        <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+        <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4"/></symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+    </svg>
+
+    <aside class="sidebar">
+        <a class="brand" href="{{ url_for('pages.home') }}"><span aria-hidden="true">₹</span> SpendWise AI</a>
+        <nav aria-label="Main">
+            {% for endpoint, label, icon in [('pages.home', 'Dashboard', 'i-home'), ('pages.transactions_page', 'Transactions', 'i-list'), ('pages.assistant_page', 'AI Assistant', 'i-chat')] %}
+            <a href="{{ url_for(endpoint) }}" {% if request.endpoint == endpoint %}aria-current="page"{% endif %}>
+                <svg class="icon" aria-hidden="true"><use href="#{{ icon }}"/></svg>{{ label }}
+            </a>
+            {% endfor %}
+        </nav>
+        <p id="status" role="status">Checking...</p>
+        {% if config.PASSWORD_HASH %}
+        <form method="post" action="{{ url_for('auth.logout') }}">
+            <input type="hidden" name="token" value="{{ session['token'] }}">
+            <button type="submit" class="button">Log out</button>
+        </form>
+        {% endif %}
+    </aside>
+
+    <main>
+        {% if config.DEMO %}
+        <p class="notice demo-banner">Public demo with invented data. Changes are turned off.</p>
+        {% endif %}
+        <div class="page-head">
+            <h1>{% block heading %}{% endblock %}</h1>
+            <div class="head-actions">
+                <button type="button" class="button" id="export-button" disabled>
+                    <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Export CSV
+                </button>
+                <button type="button" class="button primary" id="add-button">
+                    <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Add transaction
+                </button>
+            </div>
+        </div>
+        <noscript><p class="notice error">Turn on JavaScript to use SpendWise AI.</p></noscript>
+        {% block content %}{% endblock %}
+    </main>
+
+    {% include "_dialogs.html" %}
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    {% for name in ['home', 'api', 'format', 'validation', 'table', 'editor', 'suggest', 'export'] %}
+    <script src="{{ url_for('static', filename='js/' ~ name ~ '.js') }}"></script>
+    {% endfor %}
+    {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,717 @@
+description,category,group
+dominos pizza order,Food,1
+domino's pizza,Food,1
+dominoz pizza,Food,1
+pizza hut dinner,Food,2
+pizzahut dinner,Food,2
+swiggy food delivery,Food,3
+swigy food order,Food,3
+zomato order,Food,4
+zomatto order,Food,4
+mcdonalds burger meal,Food,5
+mc donalds burger,Food,5
+kfc chicken bucket,Food,6
+burger king whopper,Food,7
+subway sandwich,Food,8
+canteen lunch,Food,9
+college canteen lunch,Food,9
+lunch at canteen,Food,9
+masala dosa breakfast,Food,10
+dosa brekfast,Food,10
+idli vada at udupi hotel,Food,11
+chicken biryani,Food,12
+chiken biryani,Food,12
+biriyani plate,Food,12
+paneer butter masala and naan,Food,13
+chai and samosa,Food,14
+tea samosa,Food,14
+cold coffee at cafe,Food,15
+coffee at cafe,Food,15
+cafe coffee day cappuccino,Food,16
+starbucks latte,Food,17
+dinner with friends at restaurant,Food,18
+restaurant dinner,Food,18
+family restaurant bill,Food,19
+street food pani puri,Food,20
+panipuri golgappa,Food,20
+vada pav snack,Food,21
+momos from stall,Food,22
+veg momo plate,Food,22
+ice cream parlour,Food,23
+icecream cone,Food,23
+juice shop mango shake,Food,24
+mess food monthly fee,Food,25
+hostel mess charges,Food,25
+tiffin service payment,Food,26
+tiffin box subscription,Food,26
+bakery pastry and puff,Food,27
+maggi and omelette,Food,28
+dhaba meal on highway,Food,29
+haldiram sweets and namkeen,Food,30
+bigbasket grocery order,Groceries,31
+big basket groceries,Groceries,31
+blinkit groceries,Groceries,32
+blinkit grocery delivery,Groceries,32
+zepto instant grocery,Groceries,33
+dmart monthly shopping of ration,Groceries,34
+dmart ration,Groceries,34
+reliance fresh vegetables,Groceries,35
+vegetables from market,Groceries,36
+sabzi market vegetables,Groceries,36
+vegetable vendor,Groceries,36
+fruits purchase from fruit seller,Groceries,37
+fresh fruits,Groceries,37
+milk packet,Groceries,38
+daily milk,Groceries,38
+amul butter and cheese,Groceries,39
+bread and eggs,Groceries,40
+rice bag 5 kg,Groceries,41
+basmati rice packet,Groceries,41
+wheat flour atta,Groceries,42
+aata packet,Groceries,42
+cooking oil bottle,Groceries,43
+sunflower oil,Groceries,43
+toor dal and pulses,Groceries,44
+daal packets,Groceries,44
+sugar salt and spices,Groceries,45
+kirana store items,Groceries,46
+kirana shop,Groceries,46
+supermarket weekly groceries,Groceries,47
+super market grocery,Groceries,47
+onions potatoes tomatoes,Groceries,48
+curd and paneer from dairy,Groceries,49
+tea powder and coffee powder,Groceries,50
+biscuits and snacks for home,Groceries,51
+instamart order household staples,Groceries,52
+ghee jar,Groceries,53
+detergent and dish soap from grocery store,Groceries,54
+more supermarket bill,Groceries,55
+chicken and fish from meat shop,Groceries,56
+dry fruits almonds cashew,Groceries,57
+drinking water can,Groceries,58
+water jar delivery,Groceries,58
+nature basket organic items,Groceries,59
+uber ride,Transport,60
+ubr ride,Transport,60
+uber trip,Transport,60
+ola cab to station,Transport,61
+ola cab,Transport,61
+rapido bike taxi,Transport,62
+rapido ride,Transport,62
+auto rickshaw fare,Transport,63
+autorickshaw fare,Transport,63
+auto fare,Transport,63
+metro card recharge,Transport,64
+metro smart card topup,Transport,64
+metro ticket,Transport,65
+bus pass monthly,Transport,66
+monthly bus pass,Transport,66
+city bus ticket,Transport,67
+local train ticket,Transport,68
+irctc train booking,Transport,69
+irctc ticket,Transport,69
+redbus sleeper bus,Transport,70
+indigo flight ticket,Transport,71
+flight booking indigo,Transport,71
+air india airfare,Transport,72
+petrol refill,Transport,73
+petrol for bike,Transport,73
+petrl pump,Transport,73
+diesel fill up,Transport,74
+indian oil fuel station,Transport,75
+hp petrol pump,Transport,75
+bike service and oil change,Transport,76
+motorcycle servicing,Transport,76
+car repair garage,Transport,77
+puncture repair,Transport,78
+tyre puncture,Transport,78
+new scooter tyre,Transport,79
+parking charges,Transport,80
+parking fee,Transport,80
+highway toll fastag,Transport,81
+fastag recharge,Transport,81
+taxi to airport,Transport,82
+airport cab,Transport,82
+cycle repair shop,Transport,83
+share auto to college,Transport,84
+helmet and bike accessories,Transport,85
+vehicle pollution certificate,Transport,86
+two wheeler insurance renewal,Transport,87
+yulu scooter rental,Transport,88
+ferry boat ticket,Transport,89
+amazon purchase,Shopping,90
+amazon order,Shopping,90
+amzon purchase,Shopping,90
+flipkart order,Shopping,91
+flipcart order,Shopping,91
+myntra clothes,Shopping,92
+myntra clothing order,Shopping,92
+ajio fashion sale,Shopping,93
+meesho order,Shopping,94
+new jeans,Shopping,95
+denim jeans purchase,Shopping,95
+t shirt and shorts,Shopping,96
+tshirt,Shopping,96
+kurta for festival,Shopping,97
+saree from showroom,Shopping,98
+running shoes,Shopping,99
+sports shoes,Shopping,99
+sandals and slippers,Shopping,100
+chappal,Shopping,100
+winter jacket,Shopping,101
+woollen sweater,Shopping,101
+backpack for college,Shopping,102
+school bag,Shopping,102
+wrist watch,Shopping,103
+sunglasses,Shopping,104
+bluetooth earphones,Shopping,105
+earbuds,Shopping,105
+mobile phone case and screen guard,Shopping,106
+new smartphone purchase,Shopping,107
+laptop mouse and keyboard,Shopping,108
+usb charger and cable,Shopping,109
+perfume and deodorant,Shopping,110
+lipstick and makeup from nykaa,Shopping,111
+nykaa cosmetics,Shopping,111
+home decor items,Shopping,112
+wall hanging decor,Shopping,112
+bedsheet and pillow covers,Shopping,113
+kitchen utensils,Shopping,114
+steel vessels,Shopping,114
+table lamp,Shopping,115
+gift for friend birthday,Shopping,116
+birthday gift,Shopping,116
+westside store shopping,Shopping,117
+decathlon gear,Shopping,118
+furniture study chair,Shopping,119
+electricity bill,Bills and Utilities,120
+electric bill payment,Bills and Utilities,120
+electricty bill,Bills and Utilities,120
+water bill payment,Bills and Utilities,121
+municipal water charges,Bills and Utilities,121
+gas cylinder refill,Bills and Utilities,122
+lpg cylinder booking,Bills and Utilities,122
+piped gas bill,Bills and Utilities,123
+jio mobile recharge,Bills and Utilities,124
+jio recharge,Bills and Utilities,124
+airtel prepaid recharge,Bills and Utilities,125
+airtel recharge,Bills and Utilities,125
+vi postpaid bill,Bills and Utilities,126
+bsnl landline bill,Bills and Utilities,127
+broadband internet bill,Bills and Utilities,128
+internet bill,Bills and Utilities,128
+wifi monthly plan,Bills and Utilities,129
+wi fi charges,Bills and Utilities,129
+dth recharge tata play,Bills and Utilities,130
+tata sky dth,Bills and Utilities,130
+society maintenance charges,Bills and Utilities,131
+apartment maintenance fee,Bills and Utilities,131
+property tax payment,Bills and Utilities,132
+credit card late fee,Bills and Utilities,133
+bank account service charges,Bills and Utilities,134
+phone bill,Bills and Utilities,135
+current bill for house,Bills and Utilities,136
+light bill,Bills and Utilities,136
+sewage and garbage collection fee,Bills and Utilities,137
+inverter battery water topup service,Bills and Utilities,138
+act fibernet invoice,Bills and Utilities,139
+cable tv monthly charge,Bills and Utilities,140
+postpaid mobile bill payment,Bills and Utilities,141
+courier charges,Bills and Utilities,142
+sim replacement fee,Bills and Utilities,143
+locker rent charge at bank,Bills and Utilities,144
+electricity meter deposit,Bills and Utilities,145
+paytm utility payment,Bills and Utilities,146
+cloud storage monthly bill,Bills and Utilities,147
+annual debit card fee,Bills and Utilities,148
+water tanker payment,Bills and Utilities,149
+house rent,Rent,150
+monthly house rent,Rent,150
+room rent,Rent,151
+rent for room,Rent,151
+flat rent payment,Rent,152
+apartment rent,Rent,152
+pg rent,Rent,153
+paying guest rent,Rent,153
+hostel fees accommodation,Rent,154
+hostel room fee,Rent,154
+rent to landlord,Rent,155
+paid landlord,Rent,155
+office space rent,Rent,156
+shop rent,Rent,157
+rent for december,Rent,158
+december rent,Rent,158
+rent advance,Rent,159
+security deposit for flat,Rent,160
+flat security deposit,Rent,160
+shared flat rent split,Rent,161
+my share of rent,Rent,161
+monthly pg accommodation charges,Rent,162
+lease payment for apartment,Rent,163
+1 bhk rent,Rent,164
+2 bhk rental payment,Rent,165
+room rental near college,Rent,166
+rent transfer to owner,Rent,167
+owner rent transfer,Rent,167
+brokerage for rented house,Rent,168
+studio apartment monthly rental,Rent,169
+parking garage rent,Rent,170
+storage room rent,Rent,171
+coliving stay monthly,Rent,172
+nestaway rent,Rent,173
+quarterly lease instalment,Rent,174
+hostel rent second semester,Rent,175
+rental agreement charges,Rent,176
+rent arrears cleared,Rent,177
+dormitory bed charges,Rent,178
+accommodation rent during internship,Rent,179
+apollo pharmacy,Health,180
+apollo pharmacy medicines,Health,180
+medplus medical store,Health,181
+medicines from chemist,Health,182
+medicine purchase,Health,182
+medicin,Health,182
+pharmeasy order tablets,Health,183
+1mg medicine delivery,Health,184
+doctor consultation fee,Health,185
+doctor fees,Health,185
+hospital bill,Health,186
+clinic visit,Health,187
+blood test at lab,Health,188
+blood test,Health,188
+dental checkup,Health,189
+dentist visit,Health,189
+tooth filling,Health,190
+eye test and spectacles,Health,191
+optician glasses,Health,191
+contact lens solution,Health,192
+physiotherapy session,Health,193
+health insurance premium,Health,194
+vaccination charge,Health,195
+xray scan,Health,196
+x ray at diagnostic centre,Health,196
+thyrocare health package,Health,197
+paracetamol and cough syrup,Health,198
+vitamin supplements,Health,199
+first aid kit bandages,Health,200
+skin specialist dermatologist,Health,201
+therapy counselling session,Health,202
+gym membership monthly,Health,203
+gym fee,Health,203
+yoga class fee,Health,204
+ambulance charges,Health,205
+medical check up full body,Health,206
+ayurvedic treatment,Health,207
+sanitary pads,Health,208
+protein powder for fitness,Health,209
+college tuition fee,Education,210
+tuition fees,Education,210
+semester exam fee,Education,211
+examination fee,Education,211
+coaching class fees,Education,212
+udemy course,Education,213
+udemy online course,Education,213
+coursera subscription,Education,214
+reference books,Education,215
+textbook purchase,Education,215
+notebooks and pens,Education,216
+stationery notebooks,Education,216
+photocopy and printouts,Education,217
+xerox of notes,Education,217
+project report printing and binding,Education,218
+library fine,Education,219
+lab record and apron,Education,220
+scientific calculator,Education,221
+online certification exam,Education,222
+hackathon registration fee,Education,223
+workshop registration,Education,224
+python programming book,Education,225
+gate exam application form,Education,226
+ielts test booking,Education,227
+private tutor payment,Education,228
+school fees,Education,229
+educational app subscription byjus,Education,230
+leetcode premium,Education,231
+arduino kit for college project,Education,232
+engineering drawing instruments,Education,233
+study material pdf purchase,Education,234
+conference student pass,Education,235
+language learning classes,Education,236
+college admission form,Education,237
+internship training program fee,Education,238
+geeksforgeeks course,Education,239
+movie ticket,Entertainment,240
+movie tickets,Entertainment,240
+movi ticket,Entertainment,240
+bookmyshow booking,Entertainment,241
+pvr cinema,Entertainment,242
+pvr inox show,Entertainment,242
+netflix subscription,Entertainment,243
+netflx monthly,Entertainment,243
+amazon prime video membership,Entertainment,244
+disney hotstar plan,Entertainment,245
+hotstar subscription,Entertainment,245
+spotify premium,Entertainment,246
+youtube premium,Entertainment,247
+concert pass,Entertainment,248
+music concert ticket,Entertainment,248
+standup comedy show,Entertainment,249
+ipl match ticket,Entertainment,250
+cricket stadium ticket,Entertainment,250
+bowling alley,Entertainment,251
+gaming zone arcade,Entertainment,252
+steam game purchase,Entertainment,253
+bgmi uc top up,Entertainment,254
+playstation plus,Entertainment,255
+amusement park entry,Entertainment,256
+theme park ticket,Entertainment,256
+water park day,Entertainment,257
+museum entry fee,Entertainment,258
+zoo visit ticket,Entertainment,259
+pub night out,Entertainment,260
+club entry cover charge,Entertainment,260
+karaoke evening,Entertainment,261
+escape room game,Entertainment,262
+trekking trip with friends,Entertainment,263
+weekend resort fun activities,Entertainment,264
+theatre play ticket,Entertainment,265
+turf booking for football,Entertainment,266
+snooker and pool table,Entertainment,267
+comic con entry pass,Entertainment,268
+board game cafe,Entertainment,269
+atm cash withdrawal,Other,270
+money lent to friend,Other,271
+lent cash to friend,Other,271
+donation to charity,Other,272
+ngo donation,Other,272
+temple offering,Other,273
+mandir donation,Other,273
+haircut at salon,Other,274
+barber haircut,Other,274
+beauty parlour visit,Other,275
+laundry service,Other,276
+dry cleaning clothes,Other,276
+tailor stitching charges,Other,277
+passport application,Other,278
+aadhaar update fee,Other,279
+pan card application,Other,280
+traffic fine,Other,281
+challan payment,Other,281
+miscellaneous expense,Other,282
+misc,Other,282
+tip to delivery person,Other,283
+pet food and vet for dog,Other,284
+plants from nursery,Other,285
+key duplicate making,Other,286
+shoe repair at cobbler,Other,287
+mobile screen repair,Other,288
+passport size photos,Other,289
+wedding gift cash envelope,Other,290
+shagun envelope,Other,290
+notary and stamp paper,Other,291
+lost item replacement,Other,292
+birthday party contribution,Other,293
+lottery of society event,Other,294
+maid salary,Other,295
+house help payment,Other,295
+cook salary,Other,296
+pooja items,Other,297
+photography session,Other,298
+unknown payment,Other,299
+pizza order online,Food,300
+lunch order from restaurant,Food,301
+dinner delivery,Food,302
+ordered burger and fries,Food,303
+evening snacks at stall,Food,304
+breakfast at canteen,Food,305
+meal with roommates,Food,306
+food court lunch,Food,307
+dessert and sweets,Food,308
+late night food order,Food,309
+chicken roll,Food,310
+fried rice and noodles,Food,311
+thali meal,Food,312
+sandwich and juice,Food,313
+restaurant tip and dinner bill,Food,314
+birthday treat dinner,Food,315
+ate at dhaba,Food,316
+coffee and snacks,Food,317
+office lunch,Food,318
+shawarma roll,Food,319
+pav bhaji dinner,Food,320
+butter chicken meal,Food,321
+south indian meal,Food,322
+chinese food takeaway,Food,323
+buffet lunch,Food,324
+waffle and shake,Food,325
+samosa from shop,Food,326
+tea at tapri,Food,327
+lunch box from mess,Food,328
+burger combo meal,Food,329
+weekly grocery shopping,Groceries,330
+monthly ration,Groceries,331
+vegetables and fruits,Groceries,332
+grocery from local shop,Groceries,333
+milk and bread,Groceries,334
+eggs tray,Groceries,335
+buying rice and dal,Groceries,336
+cooking essentials,Groceries,337
+kitchen groceries restock,Groceries,338
+supermarket purchase,Groceries,339
+fresh tomatoes,Groceries,340
+bananas and apples,Groceries,341
+flour and oil,Groceries,342
+spices and masala packets,Groceries,343
+paneer and curd packets,Groceries,344
+household ration items,Groceries,345
+oats and cornflakes,Groceries,346
+jam and sauce bottles,Groceries,347
+frozen peas packet,Groceries,348
+grocery bill at mart,Groceries,349
+vegetable shopping,Groceries,350
+dairy products,Groceries,351
+noodles packets for home,Groceries,352
+salt and sugar,Groceries,353
+coffee jar and tea leaves,Groceries,354
+soap shampoo from kirana,Groceries,355
+fruit basket,Groceries,356
+groceries for the week,Groceries,357
+meat and fish purchase,Groceries,358
+cab to college,Transport,359
+auto to station,Transport,360
+bus fare,Transport,361
+train fare,Transport,362
+flight ticket to delhi,Transport,363
+fuel for bike,Transport,364
+petrol at pump,Transport,365
+ride to office,Transport,366
+taxi fare,Transport,367
+metro travel,Transport,368
+bike repair,Transport,369
+car wash and service,Transport,370
+parking at mall,Transport,371
+toll charges on highway,Transport,372
+travel to home by bus,Transport,373
+cab booking,Transport,374
+airport drop taxi,Transport,375
+shared cab fare,Transport,376
+bus ticket to pune,Transport,377
+train ticket booking,Transport,378
+rickshaw to market,Transport,379
+bike rental for a day,Transport,380
+vehicle servicing,Transport,381
+engine oil change,Transport,382
+tyre replacement,Transport,383
+driving licence renewal fee,Transport,384
+monthly travel pass,Transport,385
+uber to airport,Transport,386
+ola auto ride,Transport,387
+fuel refill for car,Transport,388
+amazon order for headphones,Shopping,389
+flipkart shoes purchase,Shopping,390
+bought new shirt,Shopping,391
+clothes shopping at mall,Shopping,392
+online shopping order,Shopping,393
+new dress,Shopping,394
+footwear purchase,Shopping,395
+bought a bag,Shopping,396
+electronics purchase,Shopping,397
+phone charger from amazon,Shopping,398
+sale shopping,Shopping,399
+gift items purchase,Shopping,400
+new watch,Shopping,401
+cosmetics purchase,Shopping,402
+accessories from store,Shopping,403
+bought jacket online,Shopping,404
+home appliance purchase,Shopping,405
+electric kettle,Shopping,406
+study table from online store,Shopping,407
+mattress purchase,Shopping,408
+curtains for room,Shopping,409
+water bottle and lunch box,Shopping,410
+trousers and belt,Shopping,411
+jewellery earrings,Shopping,412
+power bank,Shopping,413
+pen drive purchase,Shopping,414
+raincoat and umbrella,Shopping,415
+mall shopping spree,Shopping,416
+ordered jeans from myntra,Shopping,417
+new mobile cover,Shopping,418
+monthly electricity charges,Bills and Utilities,419
+power bill,Bills and Utilities,420
+water charges,Bills and Utilities,421
+gas bill payment,Bills and Utilities,422
+internet recharge,Bills and Utilities,423
+mobile data pack,Bills and Utilities,424
+phone recharge prepaid,Bills and Utilities,425
+broadband renewal,Bills and Utilities,426
+dth pack renewal,Bills and Utilities,427
+maintenance bill,Bills and Utilities,428
+utility bill payment,Bills and Utilities,429
+municipal tax,Bills and Utilities,430
+recharge for jio number,Bills and Utilities,431
+wifi bill paid,Bills and Utilities,432
+electricity unit charges,Bills and Utilities,433
+lpg refill payment,Bills and Utilities,434
+telephone charges,Bills and Utilities,435
+monthly data plan,Bills and Utilities,436
+bill payment through upi,Bills and Utilities,437
+bank sms charges,Bills and Utilities,438
+society electricity and water,Bills and Utilities,439
+airtel broadband bill,Bills and Utilities,440
+annual maintenance charge,Bills and Utilities,441
+credit card annual fee,Bills and Utilities,442
+garbage collection charges,Bills and Utilities,443
+cylinder delivery payment,Bills and Utilities,444
+postpaid bill paid,Bills and Utilities,445
+internet service provider fee,Bills and Utilities,446
+water supply bill,Bills and Utilities,447
+electric meter recharge,Bills and Utilities,448
+rent payment,Rent,449
+paid rent to owner,Rent,450
+monthly room rent,Rent,451
+january rent,Rent,452
+flat monthly rent,Rent,453
+pg monthly charges,Rent,454
+hostel accommodation fee,Rent,455
+house rent transfer,Rent,456
+my part of the rent,Rent,457
+rent for two months,Rent,458
+advance rent to landlord,Rent,459
+deposit for new room,Rent,460
+apartment lease payment,Rent,461
+shop monthly rent,Rent,462
+rented accommodation payment,Rent,463
+landlord payment,Rent,464
+room deposit,Rent,465
+paying guest charges,Rent,466
+rent for november,Rent,467
+rent for march,Rent,468
+half of flat rent,Rent,469
+pending rent paid,Rent,470
+lodge room monthly,Rent,471
+rent with maintenance to owner,Rent,472
+new pg booking advance,Rent,473
+dorm rent,Rent,474
+annual lease amount,Rent,475
+garage rented monthly,Rent,476
+owner monthly payment,Rent,477
+accommodation charges,Rent,478
+medicine from pharmacy,Health,479
+doctor visit,Health,480
+hospital charges,Health,481
+lab test fee,Health,482
+health checkup,Health,483
+dentist fees,Health,484
+eye checkup,Health,485
+pharmacy bill,Health,486
+fever tablets,Health,487
+injection at clinic,Health,488
+medical insurance payment,Health,489
+gym subscription,Health,490
+physio treatment,Health,491
+consultation with specialist,Health,492
+tablets and syrup,Health,493
+covid test,Health,494
+sugar test strips,Health,495
+blood pressure monitor,Health,496
+new spectacles lens,Health,497
+hospital admission deposit,Health,498
+dermatology treatment,Health,499
+counsellor fee,Health,500
+multivitamin capsules,Health,501
+bandage and ointment,Health,502
+mri scan charges,Health,503
+ultrasound test,Health,504
+fitness centre fee,Health,505
+homeopathy medicine,Health,506
+medical store bill,Health,507
+college fees,Education,508
+exam form fee,Education,509
+course fee,Education,510
+online class subscription,Education,511
+books for semester,Education,512
+stationery purchase,Education,513
+printing assignment,Education,514
+tuition class monthly,Education,515
+certification course,Education,516
+library membership,Education,517
+coaching institute payment,Education,518
+study notes,Education,519
+admission fee,Education,520
+workshop on machine learning,Education,521
+bought textbooks,Education,522
+semester registration,Education,523
+lab fee,Education,524
+project components for college,Education,525
+seminar entry fee,Education,526
+test series subscription,Education,527
+skill course enrollment,Education,528
+university fee,Education,529
+pen notebook and files,Education,530
+practical exam fee,Education,531
+entrance exam registration,Education,532
+online tutorial plan,Education,533
+e book purchase,Education,534
+hostel library card fee,Education,535
+college bus fee for study tour,Education,536
+programming course,Education,537
+cinema tickets,Entertainment,538
+movie with friends,Entertainment,539
+film show booking,Entertainment,540
+ott subscription,Entertainment,541
+music app subscription,Entertainment,542
+video streaming plan,Entertainment,543
+game purchase online,Entertainment,544
+concert ticket booking,Entertainment,545
+match tickets,Entertainment,546
+theme park fun,Entertainment,547
+amusement rides,Entertainment,548
+arcade games,Entertainment,549
+bowling with friends,Entertainment,550
+party at club,Entertainment,551
+event pass,Entertainment,552
+show tickets,Entertainment,553
+netflix monthly plan,Entertainment,554
+gaming recharge,Entertainment,555
+in app game coins,Entertainment,556
+football turf slot,Entertainment,557
+picnic outing fun,Entertainment,558
+fest entry ticket,Entertainment,559
+dj night entry,Entertainment,560
+magic show,Entertainment,561
+circus tickets,Entertainment,562
+aquarium visit,Entertainment,563
+adventure park,Entertainment,564
+gaming cafe hours,Entertainment,565
+fun fair rides,Entertainment,566
+movie popcorn combo,Entertainment,567
+gave money to friend,Other,568
+charity donation,Other,569
+salon haircut,Other,570
+laundry charges,Other,571
+tailor charges,Other,572
+government form fee,Other,573
+fine paid,Other,574
+miscellaneous,Other,575
+gift money,Other,576
+domestic help wages,Other,577
+repair work payment,Other,578
+temple donation,Other,579
+pet expenses,Other,580
+loan to cousin,Other,581
+other expense,Other,582
+random payment,Other,583
+tips,Other,584
+document attestation,Other,585
+lost wallet cash,Other,586
+festival contribution,Other,587
+spa visit,Other,588
+courier parcel to family,Other,589
+watch battery replacement,Other,590
+carpenter work,Other,591
+plumber charges,Other,592
+electrician visit charge,Other,593
+pest control service,Other,594
+flowers bouquet,Other,595
+shifting and packing help,Other,596

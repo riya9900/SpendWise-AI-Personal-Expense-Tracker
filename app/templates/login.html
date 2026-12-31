@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Log in | SpendWise AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="login-page">
+    <main>
+        <form class="panel" method="post" action="{{ url_for('auth.login') }}">
+            <h1>SpendWise AI</h1>
+            {% if error %}<p class="notice error" role="alert">{{ error }}</p>{% endif %}
+            <input type="hidden" name="token" value="{{ session['token'] }}">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" autocomplete="current-password"
+                   maxlength="200" required autofocus>
+            <button type="submit" class="button primary">Log in</button>
+        </form>
+    </main>
+</body>
+</html>

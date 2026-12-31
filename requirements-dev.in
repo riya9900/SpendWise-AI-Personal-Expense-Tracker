@@ -1,0 +1,4 @@
+-c requirements.txt
+pytest>=8,<10
+# Only needed for the browser tests in tests/test_browser.py
+playwright>=1.55,<1.64

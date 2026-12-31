@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}AI Assistant | SpendWise AI{% endblock %}
+{% block heading %}AI Assistant{% endblock %}
+
+{% block content %}
+<section class="panel chat" aria-label="Chat with your records">
+    <p class="notice privacy">Your question, this conversation and the records needed to answer it
+        (totals, and sometimes a few transactions with their descriptions) are sent to
+        <strong id="provider">your AI provider</strong>. The assistant can only read; it cannot change anything.</p>
+    <div id="setup" class="notice error" role="alert" hidden></div>
+    <label class="consent"><input type="checkbox" id="consent"> I agree to send this data.</label>
+
+    <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Conversation"></div>
+    <p id="thinking" class="muted" role="status" hidden>Looking at your records...</p>
+
+    <div id="suggestions" class="chips" aria-label="Suggested questions">
+        {% for question in ["Where did most of my money go this month?", "How much did I spend on food?",
+            "Compare my expenses across the last three months.", "What is my savings rate?",
+            "What does my next-month forecast look like?", "Which transactions have been flagged as unusual?"] %}
+        <button type="button" class="button">{{ question }}</button>
+        {% endfor %}
+    </div>
+
+    <form id="chat-form">
+        <label for="question">Your question</label>
+        <textarea id="question" rows="2" maxlength="500"></textarea>
+        <div class="chat-actions">
+            <button type="submit" class="button primary" id="send" disabled>Send</button>
+            <button type="button" class="button" id="clear">Clear conversation</button>
+        </div>
+    </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+{% endblock %}
