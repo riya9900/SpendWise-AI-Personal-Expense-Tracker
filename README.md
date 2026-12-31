@@ -19,8 +19,7 @@ demo** runs on invented financial data.
 | Link | Address |
 | --- | --- |
 | GitHub repository | <https://github.com/riya9900/SpendWise-AI-Personal-Expense-Tracker> |
-| Live demo | _Placeholder: not deployed yet. The Render URL will be added here._ |
-
+| Live demo | [Open SpendWise AI](https://spendwise-ai-personal-expense-tracker.onrender.com) |
 **Contents:** [Screenshots](#screenshots) · [Features](#features) ·
 [Technology](#technology-stack) · [Architecture](#architecture) ·
 [Installation and usage](#installation-and-usage) ·
